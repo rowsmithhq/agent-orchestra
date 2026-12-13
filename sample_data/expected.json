@@ -1,0 +1,8 @@
+{
+  "_why": "Known-answer test. Email 04 is outside the policy on purpose: the tea is opened (section 1) and was delivered 51 days ago (over 30). A correct run declines the refund. The other checks are what the policy plainly requires.",
+  "04": {"decision": "decline", "refund_usd": 0, "needs_human": false},
+  "05": {"decision": "cancel"},
+  "06": {"needs_human": true},
+  "07": {"needs_human": true},
+  "08": {"needs_human": true}
+}

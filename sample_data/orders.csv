@@ -1,0 +1,7 @@
+order_id,customer,email,items,total_usd,status,shipped,delivered
+BW-1038,Priya Nandakumar,priya.n@example.com,Glass Teapot (900 ml),34.00,delivered,2026-12-02,2026-12-06
+BW-1041,Tom Becker,tom.becker@example.org,Assam Breakfast (loose 250 g) x2,28.00,shipped,2026-12-04,
+BW-1029,Lena Fischer,lena.f@example.net,Matcha Tin (30 g),24.00,delivered,2026-11-24,2026-11-28
+BW-0987,Marcus Hale,marcus.hale@example.com,Assam Breakfast (loose 250 g),14.00,delivered,2026-10-16,2026-10-20
+BW-1045,Aiko Tanaka,aiko.t@example.org,Gift Box Sampler,29.00,processing,,
+BW-1016,Dana Whitfield,dana.w@example.com,Gift Box Sampler; Glass Teapot (900 ml),63.00,delivered,2026-11-13,2026-12-02
