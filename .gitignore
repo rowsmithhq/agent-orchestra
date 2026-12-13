@@ -1,4 +1,4 @@
-out/
+/out/
 .env
 __pycache__/
 *.pyc

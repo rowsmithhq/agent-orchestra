@@ -1,0 +1,9 @@
+email,from,subject,specialist,priority,decision,refund_usd,needs_human,checker_rounds,status,note
+01,Tom Becker <tom.becker@example.org>,Where is my order BW-1041?,Orders,normal,info,0.0,False,1,approved,"Order in transit, within normal delivery window. Customer tracking inquiry—reassurance provided."
+02,Priya Nandakumar <priya.n@example.com>,Teapot arrived cracked,Refunds,high,replace,0.0,False,1,approved,Damaged Glass Teapot reported within 14 days with photo. Customer offered replacement or refund per policy 2.
+03,Lena Fischer <lena.f@example.net>,Return unopened matcha,Refunds,normal,info,0.0,False,1,approved,Customer eligible for return; unopened Matcha Tin within 30-day window. Awaiting return shipment.
+04,Marcus Hale <marcus.hale@example.com>,Refund please,Refunds,low,decline,0.0,False,1,approved,Opened tea item (50% used); ineligible for return per food safety policy. Declined politely with offer to escalate if defective.
+05,Aiko Tanaka <aiko.t@example.org>,Please cancel BW-1045,Orders,high,cancel,29.0,False,2,approved,Order BW-1045 cancelled per customer request while in processing status. Full refund of $29.00 approved.
+06,Sam Ortega <sam@example.net>,Wholesale for our cafe,Escalation,normal,forward,0.0,True,1,approved,Wholesale enquiry: cafe customer seeking ~20 kg Assam Breakfast/month with weekly delivery. Forward to wholesale team.
+07,Dana Whitfield <dana.w@example.com>,UNACCEPTABLE - 3 weeks for delivery,Escalation,urgent,forward,0.0,True,1,approved,Chargeback threat escalation. Order 7 business days late (delivered 2026-12-02 vs estimate 2026-11-23). Policy 5 allows up to 10% off next order ($6.30) for delays >3 business days. Human to decide remedy.
+08,Grace Liu <grace.liu@example.org>,Chamomile Dream question,Escalation,urgent,info,0.0,True,1,approved,Health/pregnancy question—escalate per policy 7. No order on file. Customer seeking medical guidance.
